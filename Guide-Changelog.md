@@ -1,4 +1,4 @@
-> Published from [addons/navet/CHANGELOG.md](https://github.com/dmphx/onyx-liquid-addons/blob/f33de3a5e68e2b27ace4a8ef50f939360d7f48df/addons/navet/CHANGELOG.md) at `f33de3a5e68e`. [Maintained source](https://github.com/dmphx/onyx-liquid-addons/blob/main/addons/navet/CHANGELOG.md). Edit the source and republish this edition.
+> Published from [addons/navet/CHANGELOG.md](https://github.com/dmphx/onyx-liquid-addons/blob/9d7dcfb231fb5ac454d890fc5fedca1cc66f8cf3/addons/navet/CHANGELOG.md) at `9d7dcfb231fb`. [Maintained source](https://github.com/dmphx/onyx-liquid-addons/blob/main/addons/navet/CHANGELOG.md). Edit the source and republish this edition.
 
 # Changelog
 

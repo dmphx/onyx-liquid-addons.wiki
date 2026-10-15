@@ -11,4 +11,4 @@ This is a public metadata index. The application image remains private; publicat
 
 ## Documentation editions
 
-These pages are published from the repository’s versioned guides at `f33de3a5e68e`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
+These pages are published from the repository’s versioned guides at `9d7dcfb231fb`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
