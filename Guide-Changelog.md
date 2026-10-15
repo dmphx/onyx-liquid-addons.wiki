@@ -1,0 +1,46 @@
+> Published from [addons/navet/CHANGELOG.md](https://github.com/dmphx/onyx-liquid-addons/blob/f33de3a5e68e2b27ace4a8ef50f939360d7f48df/addons/navet/CHANGELOG.md) at `f33de3a5e68e`. [Maintained source](https://github.com/dmphx/onyx-liquid-addons/blob/main/addons/navet/CHANGELOG.md). Edit the source and republish this edition.
+
+# Changelog
+
+## 0.1.7
+
+- Updated Navet to `0.1.0-beta.4`
+- Polished the login experience for hosted and authenticated Home Assistant setups
+- Fixed Home Assistant add-on ingress routing for Navet internal endpoints, including dashboard profile/session APIs and RSS proxying
+- Fixed runtime credential loading for Docker and add-on deployments
+- Fixed authenticated media artwork and album art loading
+- Improved HVAC mode controls, entity synchronization, and temperature/status labels
+- Fixed lock, cover, RSS, and slide-action dashboard card interactions
+- Fixed hosted demo and GitHub Pages asset paths
+- Added dashboard profile/session sync so deployed dashboards can persist state across browser sessions
+- Expanded automated coverage for Home Assistant connections, dashboard endpoints, media artwork, cards, RSS feeds, and sessions
+
+## 0.1.6
+
+- Refreshed Home Assistant add-on bundle for release maintenance
+
+## 0.1.5
+
+- Added Home Assistant add-on presentation assets for the store view
+- Added add-on changelog metadata
+- Fixed ingress asset/logo path handling for the embedded Navet UI
+
+## 0.1.4
+
+- Fixed logo asset paths in the sidebar, onboarding dialog, and dashboard reveal
+
+## 0.1.3
+
+- Refreshed bundled add-on assets for Home Assistant ingress
+
+## 0.1.2
+
+- Fixed missing frontend chunk in the bundled add-on assets
+
+## 0.1.1
+
+- Forced add-on rebuild after ingress asset fixes
+
+## 0.1.0
+
+- Initial Home Assistant add-on packaging for Navet

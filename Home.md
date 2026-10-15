@@ -1,12 +1,14 @@
 # Onyx Liquid Add-ons documentation
 
-The public Home Assistant metadata index for the private Onyx Liquid application image.
+[Product brochure](https://github.com/dmphx/onyx-liquid-addons#readme) · [Source repository](https://github.com/dmphx/onyx-liquid-addons)
 
-## Explore the guides
+## Choose a guide
 
-- [Add-on guide](https://github.com/dmphx/onyx-liquid-addons/blob/main/addons/navet/README.md)
-- [Changelog](https://github.com/dmphx/onyx-liquid-addons/blob/main/addons/navet/CHANGELOG.md)
+- [Add-on guide](Guide-Add-on-guide)
+- [Changelog](Guide-Changelog)
+This is a public metadata index. The application image remains private; publication of metadata does not grant image access.
 
-The metadata is public. Image access is managed separately; this index does not grant access to the private image.
 
-The repository holds the maintained documentation source. Wiki editions are published from that versioned material.
+## Documentation editions
+
+These pages are published from the repository’s versioned guides at `f33de3a5e68e`. Each guide links to its maintained source. Update the source, then republish; the repository remains authoritative.
